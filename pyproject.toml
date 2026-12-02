@@ -1,6 +1,6 @@
 [project]
 name = "realclimate-contracts"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shared message contracts for the realclimate services"
 authors = [{ name = "RealClimate" }]
 requires-python = ">=3.12,<4.0"

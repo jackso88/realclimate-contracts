@@ -173,9 +173,7 @@ def test_a_chunk_requires_a_run_id():
         make_chunk(run_id="")
 
 
-@pytest.mark.parametrize(
-    ("index", "count"), [(1, 1), (2, 2), (-1, 3), (0, 0)]
-)
+@pytest.mark.parametrize(("index", "count"), [(1, 1), (2, 2), (-1, 3), (0, 0)])
 def test_the_chunk_position_must_be_inside_the_snapshot(index, count):
     with pytest.raises(ValidationError):
         make_chunk(chunk_index=index, chunk_count=count)

@@ -3,7 +3,6 @@
 REFERENCE_SYNC_REQUESTS = "reference.sync.requests"
 REFERENCE_DOWNLOADS = "downloader.reference.completed"
 REFERENCE_PIPELINE_COMPLETED = "reference.pipeline.completed"
-REFERENCE_SNAPSHOT_STATE = "reference.snapshot.state"
 CURRENT_DOWNLOADS = "downloader.current.completed"
 CORE_PROCESS_RESULTS = "core.process.results"
 CORE_DUPLICATE_MAP_STATE = "core.duplicate-map.state"

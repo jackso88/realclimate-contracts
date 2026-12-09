@@ -23,8 +23,8 @@ from realclimate_contracts.analytics import (
     SalesSeries,
     ScatterPoint,
     ScatterQuery,
-    SeasonalityQuery,
     Seasonality,
+    SeasonalityQuery,
     SeasonBucket,
 )
 from realclimate_contracts.topics import DB_RESPONSES
@@ -94,9 +94,14 @@ def test_unknown_fields_are_rejected():
 
 def test_the_product_query_has_sensible_defaults_and_limits():
     query = ProductsQuery()
+    bad_queries = [
+        {"page": 0},
+        {"page_size": 0},
+        {"page_size": MAX_PRODUCTS_PER_PAGE + 1},
+    ]
 
     assert (query.page, query.page_size, query.search) == (1, 50, "")
-    for bad in ({"page": 0}, {"page_size": 0}, {"page_size": MAX_PRODUCTS_PER_PAGE + 1}):
+    for bad in bad_queries:
         with pytest.raises(ValidationError):
             ProductsQuery(**bad)
 
@@ -128,8 +133,9 @@ def test_the_filter_options_may_be_empty():
     assert options.first_observed is None
 
 
-@pytest.mark.parametrize("value", [Decimal("-1")])
-def test_figures_cannot_be_negative(value):
+def test_figures_cannot_be_negative():
+    value = Decimal("-1")
+
     with pytest.raises(ValidationError):
         SalesPoint(period=date(2026, 1, 1), units_sold=value, revenue=0, events=0)
     with pytest.raises(ValidationError):

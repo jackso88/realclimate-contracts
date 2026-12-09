@@ -37,6 +37,8 @@ SeasonKind = Literal["month", "weekday"]
 Label = Annotated[
     str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)
 ]
+SearchText = Annotated[str, StringConstraints(strip_whitespace=True, max_length=100)]
+FilterText = Annotated[str, StringConstraints(strip_whitespace=True, max_length=200)]
 Quantity = Annotated[Decimal, Field(ge=0)]
 Money = Annotated[Decimal, Field(ge=0)]
 
@@ -124,11 +126,9 @@ class ProductsQuery(DbContract):
         page_size: Products per page.
     """
 
-    search: Annotated[str, StringConstraints(strip_whitespace=True, max_length=100)] = ""
-    brand: Annotated[str, StringConstraints(strip_whitespace=True, max_length=200)] = ""
-    category: Annotated[
-        str, StringConstraints(strip_whitespace=True, max_length=200)
-    ] = ""
+    search: SearchText = ""
+    brand: FilterText = ""
+    category: FilterText = ""
     page: int = Field(default=1, ge=1)
     page_size: int = Field(default=50, ge=1, le=MAX_PRODUCTS_PER_PAGE)
 

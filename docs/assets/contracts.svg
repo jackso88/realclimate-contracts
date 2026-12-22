@@ -1,23 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 565" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How services use realclimate-contracts">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="520" viewBox="0 0 830 520" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How services use realclimate-contracts">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
-<rect width="1040" height="565" rx="12" fill="#ffffff"/>
-<rect x="30" y="30" width="180" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="120.0" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">core</text><text x="120.0" y="78" text-anchor="middle" font-size="12" fill="#475569">client</text>
-<rect x="230" y="30" width="180" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="320.0" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">downloader_reference</text><text x="320.0" y="78" text-anchor="middle" font-size="12" fill="#475569">client</text>
-<rect x="430" y="30" width="180" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="520.0" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">analytics</text><text x="520.0" y="78" text-anchor="middle" font-size="12" fill="#475569">client</text>
-<rect x="630" y="30" width="180" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="720.0" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">dashboard</text><text x="720.0" y="78" text-anchor="middle" font-size="12" fill="#475569">client</text>
-<rect x="830" y="30" width="180" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="920.0" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">other services</text><text x="920.0" y="78" text-anchor="middle" font-size="12" fill="#475569">Envelope, topics</text>
-<rect x="230" y="180" width="580" height="70" rx="9" fill="#faf5ff" stroke="#9333ea" stroke-width="1.6"/><text x="520.0" y="208" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">realclimate-contracts</text><text x="520.0" y="228" text-anchor="middle" font-size="12" fill="#475569">Envelope · topics · db · analytics</text>
-<path d="M120 94L260 180" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M320 94L320 180" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M520 94L520 180" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M720 94L720 180" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M920 94L780 180" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<rect x="230" y="320" width="240" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="350.0" y="348" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">db.requests</text><text x="350.0" y="368" text-anchor="middle" font-size="12" fill="#475569">Kafka command</text>
-<rect x="570" y="320" width="240" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="690.0" y="348" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">db.responses</text><text x="690.0" y="368" text-anchor="middle" font-size="12" fill="#475569">Kafka reply</text>
-<rect x="400" y="450" width="240" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/><text x="520.0" y="478" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">db_service</text><text x="520.0" y="498" text-anchor="middle" font-size="12" fill="#475569">handles every command</text>
-<path d="M350 250L350 320" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M690 250L690 320" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
-<path d="M350 384L470 450" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
-<path d="M570 450L690 384" stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
-<text x="520" y="545" text-anchor="middle" font-size="13" fill="#334155">Dashed: depends on the package definitions. Solid: messages over Kafka.</text>
+<style>rect{stroke-width:1.6}.app{fill:#eff6ff;stroke:#2563eb}.ops{fill:#faf5ff;stroke:#9333ea}text{text-anchor:middle;font-size:13px;fill:#475569}.t{font-size:15px;font-weight:600;fill:#0f172a}.l{fill:none;stroke:#475569;stroke-width:1.5}</style>
+<rect width="830" height="520" rx="12" fill="#fff"/>
+<rect class="app" x="15" y="20" width="152" height="60" rx="9"/><text class="t" x="91" y="46">core</text><text x="91" y="66">client</text>
+<rect class="app" x="177" y="20" width="152" height="60" rx="9"/><text class="t" x="253" y="46">reference</text><text x="253" y="66">downloader</text>
+<rect class="app" x="339" y="20" width="152" height="60" rx="9"/><text class="t" x="415" y="46">analytics</text><text x="415" y="66">client</text>
+<rect class="app" x="501" y="20" width="152" height="60" rx="9"/><text class="t" x="577" y="46">dashboard</text><text x="577" y="66">client</text>
+<rect class="app" x="663" y="20" width="152" height="60" rx="9"/><text class="t" x="739" y="46">other services</text><text x="739" y="66">Envelope, topics</text>
+<path class="l" d="M91 80L200 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M253 80L300 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M415 80V160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M577 80L530 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M739 80L630 160" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect class="ops" x="125" y="160" width="580" height="60" rx="9"/><text class="t" x="415" y="186">realclimate-contracts</text><text x="415" y="206">Envelope · topics · db · analytics</text>
+<rect class="app" x="125" y="290" width="240" height="60" rx="9"/><text class="t" x="245" y="316">db.requests</text><text x="245" y="336">Kafka command</text>
+<rect class="app" x="465" y="290" width="240" height="60" rx="9"/><text class="t" x="585" y="316">db.responses</text><text x="585" y="336">Kafka reply</text>
+<rect class="app" x="295" y="400" width="240" height="60" rx="9"/><text class="t" x="415" y="426">db_service</text><text x="415" y="446">handles every command</text>
+<path class="l" d="M245 220V290" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M585 220V290" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M245 350L365 400" marker-end="url(#a)"/><path class="l" d="M465 400L585 350" marker-end="url(#a)"/>
+<text x="415" y="495">Dashed: depends on the package definitions. Solid: messages over Kafka.</text>
 </svg>

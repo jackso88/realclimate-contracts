@@ -4,6 +4,10 @@ Shared message contracts for the realclimate services: the Kafka `Envelope`,
 the topic registry and the pydantic payload models that services exchange.
 Services import these instead of importing each other.
 
+<p align="center">
+  <img src="docs/assets/contracts.svg" alt="Services import realclimate-contracts and talk to the database service over Kafka" width="100%">
+</p>
+
 ## Contents
 
 | Module | Purpose |
@@ -11,6 +15,7 @@ Services import these instead of importing each other.
 | `realclimate_contracts.Envelope` | Transport envelope for every Kafka message |
 | `realclimate_contracts.topics` | Names of all Kafka topics |
 | `realclimate_contracts.db` | Commands and payloads for the database service |
+| `realclimate_contracts.analytics` | Dashboard queries answered by the database service |
 
 ## Using the package
 
@@ -19,7 +24,7 @@ Add the dependency to a service with a version tag:
 ```toml
 [project]
 dependencies = [
-    "realclimate-contracts @ git+https://github.com/jackso88/realclimate-contracts.git@v0.1.0",
+    "realclimate-contracts @ git+https://github.com/jackso88/realclimate-contracts.git@v0.6.0",
 ]
 ```
 

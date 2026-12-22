@@ -13,7 +13,6 @@ from realclimate_contracts.db import (
     CATALOG_INGEST,
     MAX_PRODUCTS_PER_CHUNK,
     REFERENCE_SNAPSHOT_SET,
-    AbsentArticlesImportLegacy,
     AbsentArticlesReplace,
     AbsentArticlesState,
     CatalogChunk,
@@ -47,7 +46,6 @@ def test_articles_are_stripped_deduplicated_and_sorted():
 
 def test_articles_default_to_an_empty_list():
     assert AbsentArticlesReplace().articles == []
-    assert AbsentArticlesImportLegacy().articles == []
 
 
 @pytest.mark.parametrize("bad", ["", "   "])
@@ -68,12 +66,9 @@ def test_payloads_are_immutable():
         payload.articles = []
 
 
-def test_state_requires_the_legacy_import_flag():
-    with pytest.raises(ValidationError):
-        AbsentArticlesState(articles=["NC-1"])
-
-    state = AbsentArticlesState(articles=["NC-1"], legacy_import_done=True)
-    assert state.legacy_import_done is True
+def test_state_carries_only_the_tracked_articles():
+    state = AbsentArticlesState(articles=["NC-1"])
+    assert state.model_dump() == {"articles": ["NC-1"]}
 
 
 def test_payload_survives_an_envelope_round_trip():

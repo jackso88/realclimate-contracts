@@ -23,11 +23,10 @@ from pydantic import (
 
 # Articles hidden because the supplier catalogue no longer lists them.
 # ``get`` has an empty payload and is answered with ``AbsentArticlesState``;
-# ``replace`` carries ``AbsentArticlesReplace``; ``import_legacy`` carries
-# ``AbsentArticlesImportLegacy``. The last two are answered with an empty payload.
+# ``replace`` carries ``AbsentArticlesReplace`` and is answered with an empty
+# payload.
 ABSENT_ARTICLES_GET = "absent_articles.get"
 ABSENT_ARTICLES_REPLACE = "absent_articles.replace"
-ABSENT_ARTICLES_IMPORT_LEGACY = "absent_articles.import_legacy"
 
 # Fingerprint of the last reference spreadsheet that went through the whole
 # pipeline. ``get`` has an empty payload and is answered with
@@ -74,18 +73,8 @@ class AbsentArticlesReplace(ArticleSet):
     """Payload of ``absent_articles.replace``: the complete tracked set."""
 
 
-class AbsentArticlesImportLegacy(ArticleSet):
-    """Payload of ``absent_articles.import_legacy``: state read from old Kafka."""
-
-
 class AbsentArticlesState(ArticleSet):
-    """Payload of the answer to ``absent_articles.get``.
-
-    Args:
-        legacy_import_done: Whether the old Kafka state has already been imported.
-    """
-
-    legacy_import_done: bool
+    """Payload of the answer to ``absent_articles.get``: the tracked set."""
 
 
 class ReferenceSnapshotSet(DbContract):

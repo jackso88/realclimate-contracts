@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="520" viewBox="0 0 830 520" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How services use realclimate-contracts">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<style>rect{stroke-width:1.6}.app{fill:#eff6ff;stroke:#2563eb}.ops{fill:#faf5ff;stroke:#9333ea}text{text-anchor:middle;font-size:13px;fill:#475569}.t{font-size:15px;font-weight:600;fill:#0f172a}.l{fill:none;stroke:#475569;stroke-width:1.5}</style>
+<rect width="830" height="520" rx="12" fill="#fff"/>
+<rect class="app" x="15" y="20" width="152" height="60" rx="9"/><text class="t" x="91" y="46">core</text><text x="91" y="66">client</text>
+<rect class="app" x="177" y="20" width="152" height="60" rx="9"/><text class="t" x="253" y="46">reference</text><text x="253" y="66">downloader</text>
+<rect class="app" x="339" y="20" width="152" height="60" rx="9"/><text class="t" x="415" y="46">analytics</text><text x="415" y="66">client</text>
+<rect class="app" x="501" y="20" width="152" height="60" rx="9"/><text class="t" x="577" y="46">dashboard</text><text x="577" y="66">client</text>
+<rect class="app" x="663" y="20" width="152" height="60" rx="9"/><text class="t" x="739" y="46">other services</text><text x="739" y="66">Envelope, topics</text>
+<path class="l" d="M91 80L200 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M253 80L300 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M415 80V160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M577 80L530 160" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M739 80L630 160" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect class="ops" x="125" y="160" width="580" height="60" rx="9"/><text class="t" x="415" y="186">realclimate-contracts</text><text x="415" y="206">Envelope · topics · db · analytics</text>
+<rect class="app" x="125" y="290" width="240" height="60" rx="9"/><text class="t" x="245" y="316">db.requests</text><text x="245" y="336">Kafka command</text>
+<rect class="app" x="465" y="290" width="240" height="60" rx="9"/><text class="t" x="585" y="316">db.responses</text><text x="585" y="336">Kafka reply</text>
+<rect class="app" x="295" y="400" width="240" height="60" rx="9"/><text class="t" x="415" y="426">db_service</text><text x="415" y="446">handles every command</text>
+<path class="l" d="M245 220V290" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M585 220V290" stroke-dasharray="5 4" marker-end="url(#a)"/><path class="l" d="M245 350L365 400" marker-end="url(#a)"/><path class="l" d="M465 400L585 350" marker-end="url(#a)"/>
+<text x="415" y="495">Dashed: depends on the package definitions. Solid: messages over Kafka.</text>
+</svg>
